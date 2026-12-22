@@ -1,0 +1,55 @@
+{
+  "config": "d0",
+  "depth": 0,
+  "removed": [],
+  "condition": "gold_sched",
+  "dataset": "gsm8k",
+  "split": "test",
+  "limit": null,
+  "batch_size": 256,
+  "max_new_tokens": 12,
+  "n": 1207,
+  "n_generated": 1205,
+  "hit_cap_rate": 0.0,
+  "boxed_rate": 0.0,
+  "mean_new_tokens": 50.04647302904564,
+  "seconds": 26.905746799000553,
+  "tokens_per_second": 2241.379897406904,
+  "seconds_per_problem": 0.022328420580083448,
+  "accuracy": {
+    "acc": 0.9536039768019884,
+    "ci95": [
+      0.9411764705882353,
+      0.9652029826014913
+    ],
+    "n": 1207
+  },
+  "final_answer": {
+    "acc": 0.9577464788732394,
+    "ci95": [
+      0.9461474730737366,
+      0.9685169842584921
+    ],
+    "n": 1207
+  },
+  "skipped": 2,
+  "step_accuracy": 0.9848786311181854,
+  "failed_to_answer": 1,
+  "meta": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "config": "d0",
+    "removed": [],
+    "condition": "gold_sched",
+    "dataset": "gsm8k",
+    "split": "test",
+    "limit": null,
+    "max_new_tokens": 12,
+    "prompt_sha": "42a7ad68771d9914",
+    "calculator_format": null,
+    "n_items": 1207,
+    "ids_sha": "161e8d12a4d198ef",
+    "step_tokens": 12,
+    "scheduler": "v2"
+  }
+}

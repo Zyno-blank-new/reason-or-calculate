@@ -1,0 +1,67 @@
+{
+  "depth": 0,
+  "removed": [],
+  "condition": "own_compute",
+  "dataset": "gsmhard",
+  "split": "test",
+  "limit": null,
+  "batch_size": 256,
+  "max_new_tokens": 512,
+  "n": 1208,
+  "n_generated": 959,
+  "hit_cap_rate": 0.06256517205422316,
+  "boxed_rate": 0.9176225234619395,
+  "mean_new_tokens": 281.2919708029197,
+  "calculator_branch": {
+    "acc": 0.17798013245033112,
+    "ci95": [
+      0.1564569536423841,
+      0.19950331125827814
+    ],
+    "n": 1208
+  },
+  "model_branch": {
+    "acc": 0.13079470198675497,
+    "ci95": [
+      0.11258278145695365,
+      0.1498344370860927
+    ],
+    "n": 1208
+  },
+  "model_branch_on_correct_expressions": {
+    "acc": 0.719047619047619,
+    "ci95": [
+      0.6571428571428571,
+      0.7761904761904762
+    ],
+    "n": 210
+  },
+  "model_matches_calculator": {
+    "acc": 0.6554621848739496,
+    "ci95": [
+      0.625,
+      0.6848739495798319
+    ],
+    "n": 952
+  },
+  "seconds": 78.02009036899835,
+  "tokens_per_second": 3457.558158727665,
+  "seconds_per_problem": 0.08135567296037367,
+  "meta": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "config": "d0",
+    "removed": [],
+    "condition": "own_compute",
+    "dataset": "gsmhard",
+    "split": "test",
+    "limit": null,
+    "max_new_tokens": 512,
+    "prompt_sha": "42a7ad68771d9914",
+    "calculator_format": null,
+    "n_items": 1208,
+    "ids_sha": "1e12831f99a260c7",
+    "backfilled": true
+  },
+  "rescored": true
+}

@@ -1,0 +1,20 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+logs/
+data/external/
+.DS_Store
+# local copies and planning files, not part of the code
+downloaded results/
+/*.zip
+/Depth_on_Demand_Project_Idea.pdf
+/Reason_or_Calculate_Project_Brief.pdf
+# the report (names and NetIDs) is submitted on Brightspace
+/report/
+
+# final report PDF (has both NetIDs, goes to Brightspace only)
+/reason-or-calculate-report.pdf

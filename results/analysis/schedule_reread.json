@@ -1,0 +1,3923 @@
+{
+  "reader": "v3",
+  "runs": "results/archive/gold_sched_v2/test",
+  "configs": {
+    "d0": {
+      "made_with": "v2",
+      "n": 1205,
+      "same": 1196,
+      "rescored": 9,
+      "regenerate": 0,
+      "final_answer_before": 0.9593360995850623,
+      "final_answer_after": 0.9560165975103735,
+      "rescored_by_reason": {
+        "continues the calculation": 9
+      },
+      "changed": [
+        {
+          "id": "gsm8k-306",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-314",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-471",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-659",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-724",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-725",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-729",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-903",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1089",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        }
+      ]
+    },
+    "d1": {
+      "made_with": "v2",
+      "n": 1205,
+      "same": 1196,
+      "rescored": 9,
+      "regenerate": 0,
+      "final_answer_before": 0.9568464730290457,
+      "final_answer_after": 0.9535269709543569,
+      "rescored_by_reason": {
+        "continues the calculation": 9
+      },
+      "changed": [
+        {
+          "id": "gsm8k-95",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-261",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-314",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-471",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-659",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-725",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-763",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-920",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1089",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        }
+      ]
+    },
+    "d2": {
+      "made_with": "v2",
+      "n": 1205,
+      "same": 1183,
+      "rescored": 22,
+      "regenerate": 0,
+      "final_answer_before": 0.891286307053942,
+      "final_answer_after": 0.8871369294605809,
+      "rescored_by_reason": {
+        "continues the calculation": 22
+      },
+      "changed": [
+        {
+          "id": "gsm8k-33",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-43",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-80",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-95",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-201",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-229",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-288",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-314",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-385",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-471",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-575",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-640",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-725",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-729",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-763",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-912",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1011",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1051",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1089",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1144",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1208",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1277",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        }
+      ]
+    },
+    "d3": {
+      "made_with": "v2",
+      "n": 1205,
+      "same": 1177,
+      "rescored": 28,
+      "regenerate": 0,
+      "final_answer_before": 0.8672199170124482,
+      "final_answer_after": 0.866390041493776,
+      "rescored_by_reason": {
+        "continues the calculation": 26,
+        "fraction not in lowest terms": 2
+      },
+      "changed": [
+        {
+          "id": "gsm8k-33",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-95",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-96",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-108",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-182",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-239",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-256",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-261",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-276",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-306",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-314",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-360",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-363",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-447",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-566",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-613",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-630",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-725",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-729",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-763",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-773",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-820",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-853",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-869",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-946",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-982",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1011",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1144",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        }
+      ]
+    },
+    "r21": {
+      "made_with": "v2",
+      "n": 1205,
+      "same": 1068,
+      "rescored": 137,
+      "regenerate": 0,
+      "final_answer_before": 0.30456431535269707,
+      "final_answer_after": 0.2970954356846473,
+      "rescored_by_reason": {
+        "continues the calculation": 135,
+        "fraction not in lowest terms": 2
+      },
+      "changed": [
+        {
+          "id": "gsm8k-15",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-38",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-43",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-47",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-48",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-73",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-75",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-95",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-99",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-118",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-128",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-148",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-150",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-166",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-181",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-188",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-199",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-213",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-228",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-242",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-255",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-259",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-267",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-273",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-274",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-275",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-277",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-286",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-296",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-306",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-314",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-317",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-320",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-323",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-325",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-342",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-397",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-399",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-412",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-415",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-436",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-444",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-456",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-463",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-468",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-471",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-479",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-486",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-491",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-494",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-518",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-527",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-534",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-541",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-555",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-558",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-563",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-564",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-570",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-580",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-608",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-625",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-635",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-644",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-645",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-646",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-656",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-659",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-676",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-682",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-700",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-705",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-724",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-726",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-727",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-729",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-730",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-754",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-769",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-773",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-788",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-801",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-802",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-818",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-825",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-841",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-855",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-871",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-882",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-888",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-901",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-903",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-923",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-933",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-965",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-975",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-978",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-988",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-991",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-996",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1001",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1008",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1011",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1022",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1029",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1033",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1036",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1045",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1046",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1047",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1069",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1072",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1091",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1092",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1105",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1106",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1116",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1125",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1126",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1130",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1141",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1168",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1173",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1180",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1185",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1200",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1212",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1220",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1222",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1231",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1233",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1234",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1235",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1245",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1246",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1272",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1285",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        }
+      ]
+    },
+    "r22": {
+      "made_with": "v2",
+      "n": 1205,
+      "same": 863,
+      "rescored": 342,
+      "regenerate": 0,
+      "final_answer_before": 0.027385892116182572,
+      "final_answer_after": 0.023236514522821577,
+      "rescored_by_reason": {
+        "continues the calculation": 332,
+        "fraction not in lowest terms": 9,
+        "incomplete fraction": 1
+      },
+      "changed": [
+        {
+          "id": "gsm8k-5",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-7",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-18",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-25",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-26",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-31",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-32",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-33",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-38",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-43",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-44",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-45",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-52",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-54",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-61",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-62",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-67",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-75",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-76",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-78",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-79",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-80",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-81",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-82",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-89",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-90",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-93",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-95",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-101",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-104",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-106",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-109",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-113",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-119",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-123",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-127",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-128",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-134",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-137",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-138",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-143",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-145",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-148",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-152",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-153",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-160",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-162",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-163",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-164",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-165",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-174",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-183",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-187",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-189",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-190",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-191",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-193",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-195",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-199",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-202",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-204",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-205",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-210",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-213",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-217",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-218",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-224",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-228",
+          "status": "rescored",
+          "why": "incomplete fraction",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-232",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-237",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-239",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-243",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-252",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-254",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-255",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-260",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-261",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-270",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-271",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-273",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-275",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-276",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-280",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-282",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-287",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-306",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-314",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-315",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-317",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-318",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-322",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-328",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-336",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-341",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-349",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-352",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-354",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-355",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-358",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-359",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-361",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-362",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-363",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-369",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-370",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-371",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-374",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-383",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-386",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-387",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-391",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-393",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-396",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-401",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-403",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-404",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-408",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-410",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-414",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-417",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-440",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-444",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-445",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-446",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-448",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-451",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-453",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-467",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-469",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-470",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-471",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-478",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-480",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-488",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-489",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-494",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-499",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-506",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-507",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-513",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-520",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-521",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-525",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-526",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-528",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-530",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-531",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-534",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-535",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-538",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-540",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-545",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-550",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-551",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-574",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-575",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-582",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-584",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-587",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-588",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-590",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-592",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-596",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-597",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-598",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-602",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-607",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-608",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-613",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-618",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-621",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-625",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-627",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-631",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-632",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-633",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-638",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-641",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-646",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-648",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-654",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-659",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-661",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-663",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-666",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-668",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-669",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-674",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-676",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-678",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-683",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-695",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-696",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-701",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-704",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-705",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-718",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-723",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-725",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-728",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-729",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-735",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-737",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-739",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-753",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-757",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-758",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-759",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-773",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-778",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-785",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-792",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-800",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-802",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-809",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-811",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-820",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-822",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-827",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-830",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-854",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-860",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-861",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-864",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-871",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-872",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-873",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-876",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-882",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-884",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-885",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-886",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-887",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-896",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-904",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-912",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-915",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-918",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-923",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-937",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-942",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-943",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-944",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-950",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-955",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-958",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-963",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-967",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-972",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-975",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-982",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-986",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-988",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-996",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-997",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1000",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1001",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1003",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1005",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1006",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1007",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1011",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1014",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1016",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1019",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1021",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1023",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1024",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1026",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1029",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1030",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1035",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1045",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1046",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1050",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1053",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1056",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1060",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1063",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1064",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1070",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1073",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1077",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1086",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1093",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1102",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1105",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1109",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1110",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1113",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1114",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1117",
+          "status": "rescored",
+          "why": "fraction not in lowest terms",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1118",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1121",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1124",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1127",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1132",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1133",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1142",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1148",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1152",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1153",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1159",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1160",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1163",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1166",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1169",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1171",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1175",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1177",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1202",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1206",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1207",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1212",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1216",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1217",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1220",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1223",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1226",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1238",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1241",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1242",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1248",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1257",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": true,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1261",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1262",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1263",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1264",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1270",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1278",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1279",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1281",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1286",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1290",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1291",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1295",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1296",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1297",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1298",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1299",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1301",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        },
+        {
+          "id": "gsm8k-1306",
+          "status": "rescored",
+          "why": "continues the calculation",
+          "was_right": false,
+          "now_right": false
+        }
+      ]
+    }
+  }
+}

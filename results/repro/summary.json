@@ -1,0 +1,112 @@
+{
+  "settings": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "max_new_tokens": 256,
+    "batch_size": 48,
+    "limit": null,
+    "decoding": "greedy"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "transformers": "5.27.1",
+    "cuda": true,
+    "gpu": "NVIDIA A100-SXM4-40GB"
+  },
+  "results": [
+    {
+      "config": "full",
+      "removed": [],
+      "n_layers": 28,
+      "n": 200,
+      "accuracy": 0.475,
+      "ci95": [
+        0.405,
+        0.545
+      ],
+      "hit_cap_rate": 0.505,
+      "hash_answer_rate": 0.095,
+      "mean_new_tokens": 229.825,
+      "seconds": 50.18005402999995,
+      "tokens_per_second": 916.0014051104848,
+      "dhoka": {
+        "n_matched": 200,
+        "their_accuracy": 0.485,
+        "our_accuracy_same_items": 0.475,
+        "difference": -0.01,
+        "difference_ci95": [
+          -0.05,
+          0.03
+        ],
+        "per_problem_agreement": 0.91
+      }
+    },
+    {
+      "config": "cut4",
+      "removed": [
+        15,
+        16,
+        25,
+        26
+      ],
+      "n_layers": 24,
+      "n": 200,
+      "accuracy": 0.005,
+      "ci95": [
+        0.0,
+        0.015
+      ],
+      "hit_cap_rate": 0.995,
+      "hash_answer_rate": 0.0,
+      "mean_new_tokens": 255.63,
+      "seconds": 42.92304681799999,
+      "tokens_per_second": 1191.10836229268,
+      "dhoka": {
+        "n_matched": 200,
+        "their_accuracy": 0.005,
+        "our_accuracy_same_items": 0.005,
+        "difference": 0.0,
+        "difference_ci95": [
+          -0.015,
+          0.015
+        ],
+        "per_problem_agreement": 0.99
+      }
+    },
+    {
+      "config": "cut7",
+      "removed": [
+        13,
+        14,
+        15,
+        16,
+        24,
+        25,
+        26
+      ],
+      "n_layers": 21,
+      "n": 200,
+      "accuracy": 0.01,
+      "ci95": [
+        0.0,
+        0.025
+      ],
+      "hit_cap_rate": 0.995,
+      "hash_answer_rate": 0.0,
+      "mean_new_tokens": 255.945,
+      "seconds": 37.701642133000064,
+      "tokens_per_second": 1357.7392682106681,
+      "dhoka": {
+        "n_matched": 200,
+        "their_accuracy": 0.0,
+        "our_accuracy_same_items": 0.01,
+        "difference": 0.01,
+        "difference_ci95": [
+          0.0,
+          0.025
+        ],
+        "per_problem_agreement": 0.99
+      }
+    }
+  ]
+}

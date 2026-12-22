@@ -1,0 +1,77 @@
+{
+  "settings": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "max_new_tokens": 256,
+    "batch_size": 48,
+    "limit": 5,
+    "decoding": "greedy"
+  },
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "transformers": "5.27.1",
+    "cuda": true,
+    "gpu": "NVIDIA A100-SXM4-40GB"
+  },
+  "results": [
+    {
+      "config": "full",
+      "removed": [],
+      "n_layers": 28,
+      "n": 5,
+      "accuracy": 0.6,
+      "ci95": [
+        0.2,
+        1.0
+      ],
+      "hit_cap_rate": 0.8,
+      "hash_answer_rate": 0.0,
+      "mean_new_tokens": 253.0,
+      "seconds": 11.125796776000016,
+      "tokens_per_second": 113.69972195868179,
+      "dhoka": {
+        "n_matched": 5,
+        "their_accuracy": 0.6,
+        "our_accuracy_same_items": 0.6,
+        "difference": 0.0,
+        "difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_problem_agreement": 1.0
+      }
+    },
+    {
+      "config": "cut4",
+      "removed": [
+        15,
+        16,
+        25,
+        26
+      ],
+      "n_layers": 24,
+      "n": 5,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "hit_cap_rate": 1.0,
+      "hash_answer_rate": 0.0,
+      "mean_new_tokens": 256.0,
+      "seconds": 8.35570416600001,
+      "tokens_per_second": 153.1887647732212,
+      "dhoka": {
+        "n_matched": 5,
+        "their_accuracy": 0.0,
+        "our_accuracy_same_items": 0.0,
+        "difference": 0.0,
+        "difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "per_problem_agreement": 1.0
+      }
+    }
+  ]
+}

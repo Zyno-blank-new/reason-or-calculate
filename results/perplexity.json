@@ -1,0 +1,136 @@
+{
+  "window": 1024,
+  "n_tokens": 299078,
+  "results": [
+    {
+      "config": "ours_d0",
+      "removed": [],
+      "n_layers": 28,
+      "perplexity": 10.803866457440513
+    },
+    {
+      "config": "ours_d1",
+      "removed": [
+        16
+      ],
+      "n_layers": 27,
+      "perplexity": 11.596174704848739
+    },
+    {
+      "config": "ours_d2",
+      "removed": [
+        15,
+        16
+      ],
+      "n_layers": 26,
+      "perplexity": 12.077139227938417
+    },
+    {
+      "config": "ours_d3",
+      "removed": [
+        14,
+        15,
+        16
+      ],
+      "n_layers": 25,
+      "perplexity": 12.950658538632272
+    },
+    {
+      "config": "ours_d4",
+      "removed": [
+        14,
+        15,
+        16,
+        26
+      ],
+      "n_layers": 24,
+      "perplexity": 18.32050203370566
+    },
+    {
+      "config": "ours_d5",
+      "removed": [
+        14,
+        15,
+        16,
+        17,
+        26
+      ],
+      "n_layers": 23,
+      "perplexity": 19.9804952204664
+    },
+    {
+      "config": "ours_d6",
+      "removed": [
+        14,
+        15,
+        16,
+        17,
+        24,
+        26
+      ],
+      "n_layers": 22,
+      "perplexity": 35.97439575113174
+    },
+    {
+      "config": "ours_d7",
+      "removed": [
+        12,
+        14,
+        15,
+        16,
+        17,
+        24,
+        26
+      ],
+      "n_layers": 21,
+      "perplexity": 43.220078200475214
+    },
+    {
+      "config": "ours_d8",
+      "removed": [
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        24,
+        26
+      ],
+      "n_layers": 20,
+      "perplexity": 50.80084148521022
+    },
+    {
+      "config": "dhoka_cut4",
+      "removed": [
+        15,
+        16,
+        25,
+        26
+      ],
+      "n_layers": 24,
+      "perplexity": 37.61599882614073
+    },
+    {
+      "config": "dhoka_cut7",
+      "removed": [
+        13,
+        14,
+        15,
+        16,
+        24,
+        25,
+        26
+      ],
+      "n_layers": 21,
+      "perplexity": 85.23336190712728
+    }
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "transformers": "5.27.1",
+    "cuda": true,
+    "gpu": "NVIDIA A100-SXM4-40GB"
+  }
+}

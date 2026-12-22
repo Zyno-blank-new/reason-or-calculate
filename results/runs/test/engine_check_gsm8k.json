@@ -1,0 +1,133 @@
+{
+  "configs": [
+    "d0",
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "r21",
+    "r22"
+  ],
+  "max_diff": 0.03,
+  "results": {
+    "d0": {
+      "n": 1219,
+      "acc_round_based": 0.712059064807219,
+      "acc_single_pass": 0.716160787530763,
+      "diff_single_minus_round": 0.004101722723543888,
+      "diff_ci95": [
+        -0.007383100902378999,
+        0.015586546349466776
+      ],
+      "right_only_round_based": 22,
+      "right_only_single_pass": 27,
+      "mcnemar_p": 0.5681724128491652,
+      "agreement": 0.9598031173092699,
+      "identical_responses": 0.5840853158326497,
+      "calls_round_based": 3.228876127973749,
+      "calls_single_pass": 3.183757178014766
+    },
+    "d1": {
+      "n": 1219,
+      "acc_round_based": 0.2321575061525841,
+      "acc_single_pass": 0.22969647251845776,
+      "diff_single_minus_round": -0.002461033634126333,
+      "diff_ci95": [
+        -0.014766201804757998,
+        0.009844134536505332
+      ],
+      "right_only_round_based": 29,
+      "right_only_single_pass": 26,
+      "mcnemar_p": 0.7877061896700435,
+      "agreement": 0.9548810500410172,
+      "identical_responses": 0.3888433141919606,
+      "calls_round_based": 2.0615258408531583,
+      "calls_single_pass": 2.0467596390484
+    },
+    "d2": {
+      "n": 1219,
+      "acc_round_based": 0.17883511074651354,
+      "acc_single_pass": 0.1804757998359311,
+      "diff_single_minus_round": 0.0016406890894175555,
+      "diff_ci95": [
+        -0.01066447908121411,
+        0.01394585726004922
+      ],
+      "right_only_round_based": 30,
+      "right_only_single_pass": 32,
+      "mcnemar_p": 0.899076313652859,
+      "agreement": 0.9491386382280558,
+      "identical_responses": 0.3666940114848236,
+      "calls_round_based": 2.0426579163248566,
+      "calls_single_pass": 2.0229696472518457
+    },
+    "d3": {
+      "n": 1219,
+      "acc_round_based": 0.08613617719442165,
+      "acc_single_pass": 0.08531583264971287,
+      "diff_single_minus_round": -0.0008203445447087777,
+      "diff_ci95": [
+        -0.013125512715340444,
+        0.011484823625922888
+      ],
+      "right_only_round_based": 30,
+      "right_only_single_pass": 29,
+      "mcnemar_p": 1.0,
+      "agreement": 0.9515996718621821,
+      "identical_responses": 0.3634126333059885,
+      "calls_round_based": 2.0139458572600493,
+      "calls_single_pass": 1.9639048400328138
+    },
+    "d4": {
+      "n": 1219,
+      "acc_round_based": 0.01804757998359311,
+      "acc_single_pass": 0.01804757998359311,
+      "diff_single_minus_round": 0.0,
+      "diff_ci95": [
+        -0.008203445447087777,
+        0.007383100902378999
+      ],
+      "right_only_round_based": 12,
+      "right_only_single_pass": 12,
+      "mcnemar_p": 1.0,
+      "agreement": 0.9803117309269893,
+      "identical_responses": 0.19360131255127153,
+      "calls_round_based": 7.543068088597211,
+      "calls_single_pass": 4.400328137817883
+    },
+    "r21": {
+      "n": 1219,
+      "acc_round_based": 0.5127153404429861,
+      "acc_single_pass": 0.505332239540607,
+      "diff_single_minus_round": -0.007383100902378999,
+      "diff_ci95": [
+        -0.02132895816242822,
+        0.006562756357670222
+      ],
+      "right_only_round_based": 42,
+      "right_only_single_pass": 33,
+      "mcnemar_p": 0.3556992390814875,
+      "agreement": 0.9384741591468416,
+      "identical_responses": 0.42165709598031176,
+      "calls_round_based": 4.213289581624283,
+      "calls_single_pass": 3.7440525020508613
+    },
+    "r22": {
+      "n": 1219,
+      "acc_round_based": 0.4831829368334701,
+      "acc_single_pass": 0.48974569319114025,
+      "diff_single_minus_round": 0.006562756357670222,
+      "diff_ci95": [
+        -0.006562756357670222,
+        0.019688269073010665
+      ],
+      "right_only_round_based": 29,
+      "right_only_single_pass": 37,
+      "mcnemar_p": 0.38905246054779274,
+      "agreement": 0.9458572600492207,
+      "identical_responses": 0.43150123051681705,
+      "calls_round_based": 3.509433962264151,
+      "calls_single_pass": 3.604593929450369
+    }
+  }
+}

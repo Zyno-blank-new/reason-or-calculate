@@ -1,0 +1,52 @@
+{
+  "depth": 2,
+  "removed": [
+    15,
+    16
+  ],
+  "condition": "expr",
+  "dataset": "gsmhard",
+  "split": "test",
+  "limit": null,
+  "batch_size": 256,
+  "max_new_tokens": 128,
+  "n": 1208,
+  "n_generated": 1208,
+  "hit_cap_rate": 0.0008278145695364238,
+  "boxed_rate": 0.8460264900662252,
+  "mean_new_tokens": 12.82864238410596,
+  "valid_rate": 0.9759933774834437,
+  "has_operator_rate": 0.20281456953642385,
+  "only_problem_numbers_rate": 0.5786423841059603,
+  "formulation": {
+    "acc": 0.0173841059602649,
+    "ci95": [
+      0.01076158940397351,
+      0.024834437086092714
+    ],
+    "n": 1208
+  },
+  "seconds": 16.217800541999168,
+  "tokens_per_second": 955.5549755262736,
+  "seconds_per_problem": 0.013425331574502623,
+  "meta": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "config": "d2",
+    "removed": [
+      15,
+      16
+    ],
+    "condition": "expr",
+    "dataset": "gsmhard",
+    "split": "test",
+    "limit": null,
+    "max_new_tokens": 128,
+    "prompt_sha": "302d1d8cde35af54",
+    "calculator_format": null,
+    "n_items": 1208,
+    "ids_sha": "1e12831f99a260c7",
+    "backfilled": true
+  },
+  "rescored": true
+}

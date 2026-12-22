@@ -1,0 +1,56 @@
+{
+  "config": "rand1_d6",
+  "depth": 6,
+  "removed": [
+    4,
+    15,
+    16,
+    18,
+    22,
+    23
+  ],
+  "condition": "cot",
+  "dataset": "gsm8k",
+  "split": "test",
+  "limit": null,
+  "batch_size": 256,
+  "max_new_tokens": 512,
+  "n": 1219,
+  "n_generated": 1219,
+  "hit_cap_rate": 0.5086136177194421,
+  "boxed_rate": 0.01394585726004922,
+  "mean_new_tokens": 376.12469237079574,
+  "seconds": 79.82051106700055,
+  "tokens_per_second": 5744.087501709216,
+  "seconds_per_problem": 0.06548032080968053,
+  "accuracy": {
+    "acc": 0.02543068088597211,
+    "ci95": [
+      0.017227235438884332,
+      0.03527481542247744
+    ],
+    "n": 1219
+  },
+  "meta": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "config": "rand1_d6",
+    "removed": [
+      4,
+      15,
+      16,
+      18,
+      22,
+      23
+    ],
+    "condition": "cot",
+    "dataset": "gsm8k",
+    "split": "test",
+    "limit": null,
+    "max_new_tokens": 512,
+    "prompt_sha": "b03fc2a0b17fade8",
+    "calculator_format": null,
+    "n_items": 1219,
+    "ids_sha": "ee3ef13fbd9c5920"
+  }
+}
